@@ -1,1 +1,5 @@
 COMMAND USED: cat./-
+----------------------------------------------------
+In Linux when a file is named - and if we search for is with just - linux treats it like.. waiting for the keyboard input from the user.
+So we use ./ after the cat command to tell Linux to search for a file named - in this exact current folder.
+Like so i was able to find the password for the next level.
