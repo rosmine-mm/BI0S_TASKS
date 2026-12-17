@@ -1,0 +1,8 @@
+COMMANDS USED: find / -type f -user bandit7 -group bandit6 -size 33c 2>/dev/null
+               cat file path
+---------------------------------------------------------------------------------------------
+This level asked to find the file from the entire sever which is owned by the user bandit7 group bandit6 and is of 33 bytes. So i used find command to search for the 
+file in the server from the root which is mentioned as / and mention its specifications using -type f -user bandit7 -group bandit6 and -size 33c . When i search for
+this specifiedd file from the root it will also try to search into some restricted files too. So the screen will be flooded with error messages. Inoreder to remove this 
+we use 2>/dev/null. This sends all the error messages to a balck hole /dev/null and only the specified will be dispalyed. Then using the cat command i found the password 
+to the next level. 
