@@ -1,0 +1,4 @@
+COMMAND USED: cat "./--filename with spaces--"
+----------------------------------------------------------
+Whenever there is a filename with spaces in it Linux thinks as a different files.. So when i cover them using " " Linux will consider it as a single file
+and the ./ is used because of the lreading --. After running the commands i found the password for the next level.
