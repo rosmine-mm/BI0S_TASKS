@@ -1,4 +1,5 @@
 COMMANDS USED: ls 
               cat readme
+-------------------------------------------------------------
 It was mentioned that the password is stored in file readme. To list the files in the directory i used ls and to read the contents in the file is used
 cat command . Then i found the password for the next level.
