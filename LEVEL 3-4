@@ -1,0 +1,7 @@
+COMMAND USED: cd inhere
+              ls -la
+              cat ...Hiding-From-You
+------------------------------------------------------------
+In Linux some files are hidden. Those cannot be listed usinf the ls -l command . To see those we use the command ls -la. -a lists all
+the hidden files. Hidden files are in the format .filename. Then after listing the hidden files too i used cat command to read it and 
+so dound the password for the next level.
