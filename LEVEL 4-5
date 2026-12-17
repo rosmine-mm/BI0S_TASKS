@@ -1,0 +1,8 @@
+COMMANDS USED: cd inhere
+               file ./*
+               cat ./-filename
+----------------------------------------------------------------------
+In this level the directory had 10 files and those 9 of them where some random binary data. Only i had the password to the next level.
+The file command is used to find the file signature.. it will look into the first few bytes of the file and find its type..those bytes are called the magicc bytes.
+files ./* is used so that the linux will go through all the files together and list the file types. Amongg the list printed one file had the type ass ASCII text. This
+had the password in it. Then i used cat./-filename to read it.
