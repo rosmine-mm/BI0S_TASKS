@@ -1,0 +1,7 @@
+COMMAND USE: find inhere -type f -size 1033c ! -executable
+            cat file path
+---------------------------------------------------------------------------------
+It was mentioned that the password is stored in a human readable file of size 1033 bytes which is not executable and we have to find this exact 
+file from a directory which had many other subfolders and many other files. So to fiind this exact file i used find command -type tells linux to 
+search for a specific file of size 1033 bytes which is not executablen .. i the command c is used instead of bytess.. (c=bytes). Then cat command is used to open the 
+file.. here we gave the path instaed of the file name. Like so the password was obtained.
