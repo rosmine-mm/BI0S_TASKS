@@ -1,0 +1,5 @@
+COMMANDS USED:grep "millionth" data.txt
+--------------------------------------------------------------------------
+It was mentioned that the password for the next level is stored in the file called data.txt is placed next to the word millionth in that file . But the file hass too
+many data and is difficult to read the entire file. So we used grep to go through the file line by line and find the line containing the word millionth. And hence the 
+password was found. 
