@@ -1,0 +1,4 @@
+COMMAND USED: sort data.txt | uniq -u
+-----------------------------------------------------------------------------------
+The file has identical lines if i used only uniq it will check only th eadjacent lines. First i used sort to group all the identical lines and then used uniq -u
+which printed the line without any duplicates. And hence the password was found
