@@ -1,0 +1,4 @@
+COMMAND USED: strings data.txt | grep "==="
+------------------------------------------------------------------------
+The password is stored in a file which is a compiled binary file with unreadable symbols hiding the readable password which starts with many ==. To extract only 
+the human readable sentence we use string command and use grep to search for the line in the file which starts with ==. Like so the password was found.
