@@ -1,0 +1,4 @@
+COMMAND USED: base64 -d data.txt
+----------------------------------------------------------------------------------
+The text in the file data.txt looked scrambled and ended with == signs. This is beacuse it was encoded in base64. The command  base64 -d decoded it back into 
+plaintext and the password was found.
