@@ -1,0 +1,41 @@
+COMMAND USED:
+              cd $(mktemp -d)
+              cp ~/data.txt .
+              xxd -r data.txt > data2.bin
+              
+              # Layer 1: gzip
+              file data2.bin
+              mv data2.bin data2.gz && gzip -d data2.gz
+              
+              # Layer 2: bzip2
+              file data2
+              mv data2 data2.bz2 && bzip2 -d data2.bz2
+              
+              # Layer 3: gzip
+              file data2
+              mv data2 data2.gz && gzip -d data2.gz
+              
+              # Layer 4: tar (extracts data5.bin)
+              file data2
+              tar -xf data2
+              
+              # Layer 5: tar (extracts data6.bin)
+              file data5.bin
+              tar -xf data5.bin
+              
+              # Layer 6: bzip2
+              file data6.bin
+              mv data6.bin data6.bz2 && bzip2 -d data6.bz2
+              
+              # Layer 7: tar (extracts data8.bin)
+              file data6
+              tar -xf data6
+              
+              # Layer 8: gzip (produces plain ASCII text file data8)
+              file data8.bin
+              mv data8.bin data8.gz && gzip -d data8.gz
+              
+              file data8
+              cat data8
+---------------------------------------------------------------------------------------------------------------------------------
+This level was a bi tougher when compared withthe previous ones. 
