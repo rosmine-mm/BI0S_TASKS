@@ -1,0 +1,4 @@
+COMMAND USED: cat data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m'
+--------------------------------------------------------------------------------------------------------
+The password was stored in a file if text when evry letters where shifted by 13 places i,e; A became N 
+and 
